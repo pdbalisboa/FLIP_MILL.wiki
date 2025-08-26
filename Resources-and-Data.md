@@ -18,7 +18,9 @@ The V&A Collections API grants access to over a million object records and half 
 
 Linked Art is a collaborative standard and API model that describes cultural heritage data in a structured, interoperable way. Based on internationally accepted standards like CIDOC-CRM, it enables scalable cross-institution research and supports the integration of heterogeneous cultural data. The model is designed for usability and extensibility and has reached version 1.0 with participation from leading museums and heritage professionals.
 
-### List of Institutions (You can contribute to this list by editing this section as a collaborator).
+### List of Institutions 
+
+(You can contribute to this list by editing this section as a collaborator).
 
 | Institution / Project                          | Origin         | Institutional Page |
 |------------------------------------------------|----------------|---------------------|
@@ -105,13 +107,13 @@ You can think of APIs as bridges between institutional knowledge and our collabo
 
 ## The Europeana API 
 
-(the following content has been retrieved from the [original source](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385313793/Europeana+APIs+Documentation) and adapted when necessary for the context of the MILL event) 
+(The following content has been retrieved from the [original source](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385313793/Europeana+APIs+Documentation) and adapted when necessary for the context of the MILL event) 
 
 The Europeana APIs allow you to build applications that use the wealth of our collections drawn from the major museums, libraries, archives and galleries from across Europe. They have partnered with over 4,000 cultural institutions from across Europe who have digitised millions of cultural heritage items, from books and paintings to 3D objects and audiovisual material.
 
 For the purpose of our event, we will be using each an individual search API. If you wish to request your own individual API to work on before or after the event, you can access the how-to [here](https://europeana.atlassian.net/wiki/spaces/EF/pages/2462351393/Accessing+the+APIs). 
 
-Europeana has different APIs for different purposes. The Search [API](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385739812/Search+API+Documentation) provides a way to search for metadata records and media on the Europeana repository. For example, you would use the Search API to get a response to the query give me all the results for the word "Vermeer". 
+Europeana has [different APIs for different purposes](https://europeana.atlassian.net/wiki/spaces/EF/pages/2461270026/API+Suite). The Search [API](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385739812/Search+API+Documentation) provides a way to search for metadata records and media on the Europeana repository. For example, you would use the Search API to get a response to the query give me all the results for the word "Vermeer". 
 
 ### Search API
 
@@ -128,11 +130,56 @@ You can choose to only return objects with certain copyright statements, or you 
 **The aim of our activity will be to expand the Europeana search platform by comparing two or more parameters at once, which would help us to infer or speculate on possible existing gaps in collections.** 
 
 This also allows us to:
+* Customise the search based on our interests and objectives
+* Clean and sort the data as we wish
 * Create custom visualisations of the data collected
 * Make on-point analysis
-* Customise the search based on our interests and objectives
 
-### Query syntax
+## Query syntax
+
+### What is a Query Syntax?
+
+A query syntax is a set of rules that tells a database or API how to interpret your search request.
+
+Think of it like grammar in a language:
+
+If you follow the rules, the system understands you.
+
+If you break them, you might get no results or wrong results.
+
+When using the Europeana Search API, queries follow a specific syntax based on the Europeana Data Model (EDM).
+
+### The Europeana Data Model (EDM)
+
+The EDM is the data structure Europeana uses to describe cultural heritage objects. It defines fields (metadata elements) such as:
+
+> title – the title of the object
+
+> creator – who made it
+
+> type – what kind of object it is (painting, book, photograph)
+
+> provider – the institution providing the data
+
+> country – where it comes from
+
+> language – metadata language
+
+> year or date – time period
+
+When you write a query, you can use these fields to filter or refine your search.
+
+**Why it matters for us**
+
+EDM query syntax lets participants target very specific subsets of collections (e.g., women photographers in 19th-century France).
+
+It helps us find gaps (e.g., if few or no works show up under “African textiles” in certain time ranges).
+
+By standardizing how queries work, it enables cross-institutional comparisons (Rijksmuseum, V&A, Europeana, etc.).
+
+For the purpose of our activity, and to make sure we have enough time to experiment, we will go through and experiment with a set of selected parameters. 
+
+You can explore more parameters beforehand or after the event, learning about them [here](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385739812/Search+API+Documentation#Query,-Filter,-and-Faceting-Fields). 
 
 
 
