@@ -12,11 +12,11 @@ This public repository has been set up for an on-site **collaborative session at
 
 
 ### Quick links:
-* About the Event
-* Schedule and Logistics
-* Participants
-* Resources & Data
-* Projects / Outputs
+* [About the event](https://github.com/pdbalisboa/FLIP_MILL/wiki#about-the-event)
+* [Schedule and Logistics](https://github.com/pdbalisboa/FLIP_MILL/wiki#about-the-event)
+* [Participants](https://github.com/pdbalisboa/FLIP_MILL/wiki#participants)
+* [About the organisers](url)
+* FAQ
 
 
 ***
@@ -76,18 +76,29 @@ https://mill.pt/
 
 
 **Public transport:** 
+
 Buses / stops
+
 19b (Faculdade de Medicina)
+
 767 (Campo Mártires da Pátria)
+
 760 (Campo Mártires da Pátria)
+
 17b (Campo Mártires da Pátria)
+
 723 (Campo Mártires da Pátria)
+
 730 (Campo Mártires da Pátria)
 
+
 Metro / stops
+
 Linha Verde/Green line (Indendente) 
 
+
 **Accessibility**: 
+
 MILL is situated at the Calçada do Moinho de Vento, 14B, almost at the top of the hill and its entrance has cobblestones and a couple of small steps. Assistance from the PdBA and the MILL team would be provided to facilitate the entrance of those with reduced mobility. Inside, MILL provides a spacious working environment. We kindly ask you to specify any needs when accepted into the programme. We will do our best to provide a welcoming and accessible environment!
 
 Contact
@@ -113,5 +124,35 @@ https://www.jessicaconnor.me/
 
 ***
 
+### ABOUT
+
 Expanding Collections is a Creative FLIP Cross-Sectoral Pioneers-funded project. 
 
+**Creative FLIP's Cross Sectoral Pioneers Programme** supports innovative projects through cross-disciplinary collaboration. [10 innovative pairs](https://creativeflip.creativehubs.net/post/cross-sectoral-pioneers-program) were selected from the Cultural and Creative Sectors (CCSI) and beyond to team up, create, and explore new possibilities together. The  program aims to foster cross-sectoral collaboration, create tangible outputs, enhance peer learning and exchange, and promote innovation through creativity and AI. 
+
+**Expanding Collections** , a collaborative initiative by [PdBA Lisboa](https://palaciodasbelasartes.pt/) (Portugal) and the [Internet Teapot Studio](https://internetteapot.com/) (Netherlands), is an independent project and **one of Creative FLIP's 10 pioneering projects**, that seeks to develop a public-facing online platform designed to foster collaboration between EU-based collection institutions and international creative practitioners. Its goal is to support inclusivity-driven practices that transcend institutional constraints by offering a data flagging system that helps identify and prioritise critical issues for joint action. For the Creative FLIP programme, the activities will be conducted by PdBA curator Lia Carreira and data engineer Daníel Eldjarn Vilhjalmsson. 
+
+**Lia Carreira** (BR/PT)  is a curator and collection-based researcher with a focus on Media Art practices and Digital Culture. She has a multidisciplinary background and diverse professional experience, including: a research track in Media, Art, Archival and Curatorial practices; a concomitant production experience in the Creative Industries; a background in data analysis, categorisation and visualisation, aligned with practical experiences with collection databases, asset handling, and documentation; and a foundation in art history. She is currently a PhD researcher at the University of Southampton (UK), has a first Master's in Media Technologies and Aesthetics (UFRJ, Brazil) and a second Master's in Media Arts Cultures (Danube University Krems, Aalborg University, and the City University of Hong Kong) with research on online platforms and experimental practices. 
+
+**Daníel Eldjarn Vilhjalmsson** (IS) is a project manager and data scientist with a background in software development and data search, processing and statistical analysis. He has a Bachelor's in Computer Science (Háskóli Íslands) and a Master of Science in Engineering (Aalborg University), where he met the Host’s researcher Lia Carreira. From their connection, they have previously collaborated on independent projects for the CCSI, in developing public activities (artistic residency and workshops) within the intersection of Art & Technology. He was also a Software Developer and Data Engineer at Statistics Iceland, the national statistics Institute. He also has a passion for the arts, with a focus on photography, and a track record of projects in Green Energy and Environmental Sciences.
+
+---
+
+### Frequently Asked Questions
+
+**In what language will the event be held?**
+Due to its international nature and data standards, this session will be held in English. Portuguese support will be provided.
+
+**I don't have a laptop, can I still participate?** We kindly ask selected participants to bring their own laptop or similar device to participate in the activity. As this is a group hands-on activity, other forms of participation are possible. Please notify the PdBA team if you are unable to bring your own device so that we can plan the group dynamics accordingly. 
+
+**I am not located in Portugal, can I still apply?** Although preference will be given to those situated in Portugal, participants from outside the region are eligible to apply. However, do note that the event does not provide any financial, travel or visa support. We are, nevertheless, able to provide a letter of acceptance for those seeking travel support elsewhere. 
+
+**Is the event location wheelchair accessible?** MILL is situated at the Calçada do Moinho de Vento, 14B, almost at the top of the hill and its entrance has cobblestones and a couple of small steps. Assistance from the PdBA and the MILL team would be provided to facilitate the entrance of those with reduced mobility. Inside, MILL provides a spacious working environment.  We kindly ask you to specify any needs when accepted to the programme. We will do our best to provide a welcoming and accessible environment! 
+
+---
+
+**Production:** [PdBA Lisboa](https://palaciodasbelasartes.pt/)
+
+**Funded by:** [Creative FLIP](https://creativeflip.creativehubs.net/post/cross-sectoral-pioneers-program)
+
+**For more information:** contacto@palaciodasbelasartes.pt
