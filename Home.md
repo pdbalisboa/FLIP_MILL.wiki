@@ -124,7 +124,7 @@ https://www.jessicaconnor.me/
 
 ***
 
-### ABOUT
+### About the organisers
 
 Expanding Collections is a Creative FLIP Cross-Sectoral Pioneers-funded project. 
 
