@@ -107,4 +107,26 @@ You can think of APIs as bridges between institutional knowledge and our collabo
 
 ## The Europeana API 
 
-(the following content has been retreived from the original source at ) 
+(the following content has been retrieved from the [original source](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385313793/Europeana+APIs+Documentation) and adapted when necessary for the context of the MILL event) 
+
+The Europeana APIs allow you to build applications that use the wealth of our collections drawn from the major museums, libraries, archives and galleries from across Europe. They have partnered with over 4,000 cultural institutions from across Europe who have digitised millions of cultural heritage items, from books and paintings to 3D objects and audiovisual material.
+
+For the purpose of our event, we will be using each an individual search API. If you wish to request your own individual API to work on before or after the event, you can access the how-to [here](https://europeana.atlassian.net/wiki/spaces/EF/pages/2462351393/Accessing+the+APIs). 
+
+Europeana has different APIs for different purposes. The Search [API](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385739812/Search+API+Documentation) provides a way to search for metadata records and media on the Europeana repository. For example, you would use the Search API to get a response to the query give me all the results for the word "Vermeer". 
+
+### Search API
+
+The Search API is the easiest API to use and understand. It interacts with Europeana's data in much the same way as the [Europeana website](http://www.europeana.eu/) does. 
+
+You can search for keywords, and the API will return all records that match that keyword. 
+
+You can refine your search with more advanced filters and advanced [query syntax](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385739812/Search+API+Documentation#Query-Syntax). 
+
+You can choose to only return objects with certain copyright statements, or you can choose to return the results in a language of your choice. This means that with the Search API, you can get a response to the query: 'Give me all objects by Vermeer that are openly licensed and have high-resolution images.'
+
+**For our hands-on activity, and to make sure we have enough time to experiment, we will work with pre-prepared queries **(although you are welcome to prepare and propose your own), where you will be able to adapt the search parameters based on your interests and field questions. 
+
+**The aim of our activity will be to expand the Europeana search platform by comparing two or more parameters at once, which would help us to infer or speculate on possible existing gaps in collections. **
+
+
