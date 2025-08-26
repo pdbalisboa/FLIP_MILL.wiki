@@ -46,28 +46,9 @@ Once registered on github and added as a collaborator, follow these steps:
 > Click Save Page.
 
 
-### Markdown Cheatsheet (basics)
+### Markdown Basics
 
-Heading → # Title (bigger), ## Subtitle (smaller)
-
-Bold → **bold text**
-
-Italic → *italic text*
-
-Bullet list → - item
-
-Numbered list → 1. item
-
-Link → [link text](https://example.com)
-
-Image → ![alt text](imageurl.png)
-
-Example:
-
-> ## My Project  
-> - **Team members:** Alice, Bob  
-> - **Goal:** Explore museum dataset  
-> - [Project repo](https://github.com/example)  
+For a detailed guide: [GitHub markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 
 ### How to Engage
