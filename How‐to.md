@@ -1,4 +1,3 @@
-How-to
 
 Welcome to the Expanding Collections Collaborative Session (FLIP_MILL) Wiki!
 
