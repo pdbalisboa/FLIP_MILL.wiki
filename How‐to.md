@@ -4,7 +4,7 @@ Welcome to the Expanding Collections Collaborative Session (FLIP_MILL) Wiki!
 
 This page explains how GitHub Wikis work, so you can easily contribute to our shared documentation.
 
-### ✨ What is GitHub?
+### What is GitHub?
 
 GitHub is an online platform used by developers, researchers, and creators to collaborate on projects.
 
@@ -13,7 +13,7 @@ Each project (called a repository) can have a Wiki, which works like a collabora
 You don’t need to be a programmer to use it — basic Markdown (simple text formatting) is enough.
 
 
-### 📄 What is a Wiki Page?
+### What is a Wiki Page?
 
 A Wiki page is like a document that anyone with access can read or edit.
 Here we will use Wiki pages to:
@@ -29,7 +29,7 @@ Here we will use Wiki pages to:
 * Reflect on what we learned
 
 
-### ✍️ How to contribute to a page
+### How to contribute to a page
 
 To edit a Wikipage in this repository, contact one of the organisers to be added as a collaborator. You will need a GitHub credential. 
 
@@ -37,7 +37,7 @@ Once registered on github and added as a collaborator, follow these steps:
 
 > Navigate to the page you want to edit.
 
-> Click the “Edit” (✏️ pencil icon) button at the top right.
+> Click the “Edit” (pencil icon) button at the top right.
 
 > Make your changes using Markdown formatting (see cheatsheet below).
 
@@ -46,7 +46,7 @@ Once registered on github and added as a collaborator, follow these steps:
 > Click Save Page.
 
 
-### 📝 Markdown Cheatsheet (basics)
+### Markdown Cheatsheet (basics)
 
 Heading → # Title (bigger), ## Subtitle (smaller)
 
@@ -70,7 +70,7 @@ Example:
 > - [Project repo](https://github.com/example)  
 
 
-### 🤝 How to Engage
+### How to Engage
 
 Be respectful: This is a collaborative and interdisciplinary space.
 
@@ -83,4 +83,4 @@ Unsure about editing? → Add a note in the Discussion or share with the organis
 
 
 
-👉 For a more detailed guide: [GitHub Docs – Working with Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+For a more detailed guide: [GitHub Docs – Working with Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
