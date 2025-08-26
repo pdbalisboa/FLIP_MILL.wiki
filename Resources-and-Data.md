@@ -1,5 +1,3 @@
-# Resources & Data
-
 Explore rich cultural heritage data via APIs and models from leading institutions. Below is an overview of each resource and how they can support your exploration of museum collection gaps and representation:
 
 ### Europeana
@@ -125,7 +123,7 @@ You can refine your search with more advanced filters and advanced [query syntax
 
 You can choose to only return objects with certain copyright statements, or you can choose to return the results in a language of your choice. This means that with the Search API, you can get a response to the query: 'Give me all objects by Vermeer that are openly licensed and have high-resolution images.'
 
-**For our hands-on activity, and to make sure we have enough time to experiment, we will work with pre-prepared queries **(although you are welcome to prepare and propose your own), where you will be able to adapt the search parameters based on your interests and field questions. 
+**For our hands-on activity, and to make sure we have enough time to experiment, we will work with pre-prepared queries** (although you are welcome to prepare and propose your own), where you will be able to adapt the search parameters based on your interests and field questions. 
 
 **The aim of our activity will be to expand the Europeana search platform by comparing two or more parameters at once, which would help us to infer or speculate on possible existing gaps in collections. **
 
