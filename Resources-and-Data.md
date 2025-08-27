@@ -183,6 +183,8 @@ You can read through the EDM standards in depth [here](https://pro.europeana.eu/
 
 * By standardising how queries work, it enables cross-institutional comparisons (Rijksmuseum, V&A, Europeana, etc.).
 
+EDM defines an extensive list of classes and properties. In the Search API only a subset of these, corresponding to the ones found to be the most commonly used, can be used to search in the repository. 
+
 For the purpose of our activity, and to make sure we have enough time to experiment, we will go through a set of selected parameters provided through the Europeana Search API. 
 
 You can explore more parameters beforehand or after the event, learning about them [here](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385739812/Search+API+Documentation#Query,-Filter,-and-Faceting-Fields). 
