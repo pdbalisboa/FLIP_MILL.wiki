@@ -65,7 +65,7 @@ Participation is free, on-site, and no collection management, programming or dat
 
 > Each team, guided by the session hosts, will then collaborate on outlining potential flagging methods by correlating different data search parameters previously explored. The aim is to come up with possible solutions for identified challenges, enriched by each participant's experience and field interests.
 
-### Venue
+### > Venue
 
 **Location**: 
 **MILL - Makers in Little Lisbon**
@@ -76,7 +76,7 @@ https://mill.pt/
 
 https://maps.app.goo.gl/2HYZ3nXCTSjPSTrXA
 
-### Public transport:
+### > Public transport:
 
 Buses / stops
 
