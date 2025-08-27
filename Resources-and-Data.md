@@ -1,3 +1,5 @@
+## Data Resources 
+
 Explore rich cultural heritage data via APIs and models from leading institutions. Below is an overview of each resource and how they can support your exploration of museum collection gaps and representation:
 
 ### Europeana
@@ -149,6 +151,7 @@ If you break them, you might get no results or wrong results.
 
 When using the Europeana Search API, queries follow a specific syntax based on the Europeana Data Model (EDM).
 
+
 ### The Europeana Data Model (EDM)
 
 The EDM is the data structure Europeana uses to describe cultural heritage objects. It defines fields (metadata elements) such as:
@@ -167,19 +170,24 @@ The EDM is the data structure Europeana uses to describe cultural heritage objec
 
 > year or date – time period
 
+
 When you write a query, you can use these fields to filter or refine your search.
+
+You can read through the EDM standards in depth [here](https://pro.europeana.eu/page/edm-documentation)
 
 **Why it matters for us**
 
-EDM query syntax lets participants target very specific subsets of collections (e.g., women photographers in 19th-century France).
+* EDM-based query syntax lets participants target very specific subsets of collections (e.g., women photographers in 19th-century France).
 
-It helps us find gaps (e.g., if few or no works show up under “African textiles” in certain time ranges).
+* It helps us find gaps strategically (e.g., how many assets have been updated in the last two years or more in a particular country).
 
-By standardizing how queries work, it enables cross-institutional comparisons (Rijksmuseum, V&A, Europeana, etc.).
+* By standardising how queries work, it enables cross-institutional comparisons (Rijksmuseum, V&A, Europeana, etc.).
 
-For the purpose of our activity, and to make sure we have enough time to experiment, we will go through and experiment with a set of selected parameters. 
+For the purpose of our activity, and to make sure we have enough time to experiment, we will go through a set of selected parameters provided through the Europeana Search API. 
 
 You can explore more parameters beforehand or after the event, learning about them [here](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385739812/Search+API+Documentation#Query,-Filter,-and-Faceting-Fields). 
+
+## Selected parameters 
 
 
 
