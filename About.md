@@ -119,6 +119,9 @@ https://www.cienciavitae.pt//en/B915-52CE-1F11
 Jessica is an independent researcher, writer, curator, and museum consultant from the US, now living in Évora. She is interested in exploring how museums and historic sites use their resources, collections, and programming to support constituents' understanding of themselves and the world around them. As a museum consultant, Jessica provides custom staff training and audience engagement research and solutions to help better connect audiences with collections.
 https://www.jessicaconnor.me/
 
+**Vitória Capote**
+Vitória Capote is a museologist and PhD candidate in Architecture at Instituto Superior Técnico, University of Lisbon. She holds a Bachelor's degree in Museum Studies from the Federal University of Santa Catarina (UFSC), Brazil; a Master's degree in Architecture and Urbanism from PósArq/UFSC; and an Erasmus Mundus Joint Master's Degree in Architecture, Landscape and Archaeology, funded by an Erasmus+ scholarship. Her research interests focus on the challenges of preserving and disseminating architectural collections in museums and architecture centres, considering both their physical and digital spaces. Her professional experience includes internships at the Peggy Guggenheim Collection (Venice, Italy), the Archaeological Museum of Piraeus (Greece), and the Victor Meirelles Museum – Brazilian Institute of Museums (Florianópolis, Brazil).
+
 *Listed participants who consented to public sharing.
 
 
