@@ -11,7 +11,7 @@ This public repository has been set up for an on-site **collaborative session at
 ***
 
 
-### Quick links:
+**Quick links**
 * [About the event](https://github.com/pdbalisboa/FLIP_MILL/wiki#about-the-event)
 * [Schedule and Logistics](https://github.com/pdbalisboa/FLIP_MILL/wiki#about-the-event)
 * [Participants](https://github.com/pdbalisboa/FLIP_MILL/wiki#participants)
