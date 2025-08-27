@@ -2,7 +2,7 @@ Welcome to the **FLIP_MILL wiki**!
 
 This public repository has been set up for an on-site **collaborative session at the MILL - Makers in Little Lisbon**, a one-day hands-on activity part of the Expanding Collections project.
 
-### **Expanding Collections: a Collaborative Session at MILL!**
+**Expanding Collections: a Collaborative Session at MILL!**
 
 📅 Saturday, 6th of September, 11:00-17:00 (WEST)
 
