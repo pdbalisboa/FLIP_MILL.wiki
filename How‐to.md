@@ -68,7 +68,7 @@ For a more detailed guide: [GitHub Docs – Working with Wikis](https://docs.git
 
 ## Jupiter notebook
 
-(the following content was collected from original source[text](https://docs.jupyter.org/en/latest/) and adapted when necessary for this ocassion)
+(the following content was collected from [original source](https://docs.jupyter.org/en/latest/) and adapted when necessary for this ocassion)
 
 Jupyter is a large umbrella project that covers many different software offerings and tools, including the popular [Jupyter Notebook](https://jupyter-notebook.readthedocs.io/en/latest/) and [JupyterLab](https://jupyterlab.readthedocs.io/en/latest/) web-based notebook authoring and editing applications. The Jupyter project and its subprojects all center around providing tools (and [standards](https://docs.jupyter.org/en/latest/#sub-project-documentation)) for interactive computing with [computational notebooks](https://docs.jupyter.org/en/latest/#what-is-a-notebook).
 
@@ -91,7 +91,7 @@ For the purpose of our activity, participants will be able to simply access the 
 
 ## Europeana
 
-(the following content was collected from original source[text](https://www.europeana.eu/en/about-us) and adapted when necessary for this ocassion)
+(the following content was collected from [original source](https://www.europeana.eu/en/about-us) and adapted when necessary for this ocassion)
 
 The Europeana website provides cultural heritage enthusiasts, professionals, teachers, and researchers with access to Europe's digital cultural heritage. 
 
