@@ -89,7 +89,7 @@ Most people begin with Jupyter by installing an editing application that fits th
 For the purpose of our activity, participants will be able to simply access the notebook through a custom-made browser page. **Participants can decide how they prefer to conduct their experiments based on their level of experience.**
 
 
-## Europeana
+## Europeana web search
 
 (the following content was collected from [original source](https://www.europeana.eu/en/about-us) and adapted when necessary for this ocassion)
 
@@ -97,7 +97,9 @@ The Europeana website provides cultural heritage enthusiasts, professionals, tea
 
 Through their platform, we are able to directly search for the aggregated contents from providing institutions and use the available filters for advanced searches. 
 
-You can test the platform search here: https://www.europeana.eu/
+You can test the platform search [here](https://www.europeana.eu/)
+
+### Search Tips
 
 When using the search bar, it is useful to know that:
 
@@ -105,25 +107,26 @@ When using the search bar, it is useful to know that:
 * It searches all the information that describes the item, known as its metadata. For example, the item’s title and description.
 * It does not perform a full-text search of the items, e.g. it does not look at the text inside a book or a newspaper. To do this, see How to search within full-text.
 
-Tips to use the main search bar
-Quotation marks
+**Quotation marks**
 
 Using quotation marks (double quotes " ") will only return items that match the specific phrase you used. Searching for "Art Nouveau" returns items with that specific phrase in their metadata, while searching without quotation marks will return items with the words ‘art’ and ‘nouveau’ in their metadata, but not necessarily together or in that order.
 
-Wildcards
+**Wildcards**
 
 Wildcards are special characters that can stand in for unknown characters in your search term. They are useful for searching multiple terms that are similar but not identical.
 
 Use * to find words with any number of letters in the place of the asterisk. For example, ca* will find ‘cat’, ‘cap’, ‘cane’, ‘cable’, and ‘canary.’
 Use ? for a single letter wildcard; for example, ca?e will find ‘cane’, ‘care’, ‘case’, etc.
 Use ~ to find results with a similar spelling. For example, searching text~ will include words like ‘test’ ‘text’, or ‘texts’.
-Boolean operators
+
+**Boolean operators**
 
 Use the boolean operators ‘AND’, ‘OR’ and ‘NOT’ to combine search terms differently. Here are some examples:
 
 salt AND pepper gives you results with the words ‘salt’ and ‘pepper’ in their metadata.
 salt OR pepper gives you results with either the word ‘salt’ or ‘pepper’ in their metadata.
 salt NOT pepper gives you results that have the word ‘salt’ but not the word ‘pepper’ in their metadata.
+
 You can combine the operators to build more complex queries. Some examples:
 
 (Pieter AND Brueghel) NOT Younger gives you results for Pieter Brueghel, excluding the word Younger.
