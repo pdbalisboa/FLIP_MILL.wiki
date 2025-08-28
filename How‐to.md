@@ -99,13 +99,13 @@ They display digital cultural heritage from over 2000 different European providi
 
 At the present time, Europeana houses:
 
-33,255,308
- Image sources
-26,339,702
- Text sources
-1,201,555
- Sound sources
-364,778
- Video sources
-6,634 3D sources
+* 33,255,308 Image sources
+
+* 26,339,702 Text sources
+
+* 1,201,555 Sound sources
+
+* 364,778 Video sources
+
+* 6,634 3D sources
 
