@@ -4,7 +4,23 @@ Explore rich cultural heritage data via APIs and models from leading institution
 
 ### Europeana
 
-Europeana is a Europe-wide digital aggregator offering access to millions of cultural heritage items—spanning books, artworks, music, videos, 3D objects, and more—from over 2,000 European institutions. Its free-to-use APIs enable searching and retrieving metadata at scale, making it ideal for large-scale prototyping and exploration across diverse museum datasets. 
+(the following content was collected from [original source](https://www.europeana.eu/en/about-us) and adapted when necessary for this ocassion)
+
+The Europeana website provides cultural heritage enthusiasts, professionals, teachers, and researchers with access to Europe's digital cultural heritage. 
+
+They display digital cultural heritage from over 2000 different European providing institutions - but they don’t work with each of them individually. Instead, a network of aggregators collects their items and its related data, checks it thoroughly, and enriches it with information like geo-location, or links it to other material or datasets through associated people, places, or topics.
+
+At the present time, Europeana houses:
+
+* 33,255,308 Image sources
+
+* 26,339,702 Text sources
+
+* 1,201,555 Sound sources
+
+* 364,778 Video sources
+
+* 6,634 3D sources
 
 **For the on-site collaborative session at MILL we will be working with Europeana.**
 
