@@ -97,7 +97,7 @@ The Europeana website provides cultural heritage enthusiasts, professionals, tea
 
 Through their platform, we are able to directly search for the aggregated contents from providing institutions and use the available filters for advanced searches. 
 
-You can test the platform search [here](https://www.europeana.eu/)
+You can test the platform search [here](https://www.europeana.eu/) to understand how they present the content at the user level, but **for the purpose of our activity, we will expand those through** [API search queries](https://github.com/pdbalisboa/FLIP_MILL/wiki/Resources-and-Data#apis). 
 
 ### Search Tips
 
