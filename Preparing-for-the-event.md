@@ -36,6 +36,21 @@ You can also experiment with EDM, Jupiter and GitHub further if you wish to dive
 
 For more information about the venue and how to get there, read [here](https://github.com/pdbalisboa/FLIP_MILL/wiki/About#schedule-and-logistics)
 
-## At the event 
+## At the event
+ 
+### What to expect
+* We will first gather for a quick meet & greet with the participants and start with an introduction of the event, expected outcomes and process. You will have the chance to briefly introduce yourself. 
+* You will be working in thematic groups throughout the day, which have been previously assigned by the organisers. 
+* We will have a short break at lunchtime, but there will always be a team member at the venue at all times.
+* You will be guided through the hands-on activity throughout the whole process and can count on the hosts to assist you through it. 
+* We will have at the end a dedicated time to present and discuss the group outcomes.
 
-* 
+* At the end, you should have:
+Learned about the importance of open data, data models and platforms for museum collections and creative practices; 
+
+Gotten acquainted with available resources and tools;
+
+Learned and connected with peers, exchanging knowledge and experiences;
+
+Contributed to the development of independent efforts and networks, working towards more transparent and inclusive practices. 
+
