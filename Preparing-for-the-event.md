@@ -16,7 +16,11 @@ If you are already well-versed with the tools, platforms and data models present
 
 Reach out to the organisers if you wish to be added to this repository as a collaborator. 
 
-## 4. Experiment with Europeana's search website
+## 4. Experiment with Europeana's search website and other tools 
+
+A key element of our hands-on activity will be the Europeana platform and data. You are advised to experiment with their search directly through their website, to get familiarised with the data and the platform's capabilities. During our activities, we will not be using the website but diving into their data through API access, which allows us to expand on the search possibilities. You do not have to practice through the API method, but a quick test of their website search option is advised to be able to compare and fully grasp the potential of our activity's method. 
+
+You can also experiment with EDM, Jupiter and GitHub further if you wish to dive deeper (not mandatory) through online tutorials or by reading each tool's documentation sections. More details [on our how-to section of the wiki](https://github.com/pdbalisboa/FLIP_MILL/wiki/How%E2%80%90to). 
 
 ## 5. Attend the event on the 6th of September 2025 
 
