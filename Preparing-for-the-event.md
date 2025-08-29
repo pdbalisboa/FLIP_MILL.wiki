@@ -1,22 +1,24 @@
-## 1. Confirm your participation by the 28th of August 2025
+## 1. (Required) Confirm your participation by the 28th of August 2025
 
 Selected participants are asked to confirm their participation by the 28th of August so that we can plan the activities and prepare the venue accordingly. If you have received an email from the organisers and haven't yet confirmed your participation, please reach out as soon as possible. 
 
-## 2. Share your bio & photos by the 31st of August 2025
+## 2. (Optional) Share your bio & photos by the 31st of August 2025
 
 Selected participants are invited to share their bio and picture to be featured on the wiki and the PdBA social media channels as participants of the collaborative session at MILL. Check your confirmation email for details and formats accepted. 
 
-## 3. Read through the repository's wiki
+## 3. (Recommended) Read through the repository's wiki
 
 For participants to get the most out of this experience, we advise reading through the repository wiki. This should not take much of your time and will give you a broad overview of key concepts and tools that will be used in the activities. 
 
 This is particularly advised to those unfamiliar with the tools, platforms and data models (GitHub, wikis, Europeana, APIs, EDM, Jupiter) or new to the field of collection management and data analysis. **You do not have to learn them or have previous practical experience**, but getting acquainted with the terms used and their purpose in our activity will allow you to benefit more from the whole experience. 
 
+If you are new to GitHub and Wikis, please start by reading through the [how-to section](https://github.com/pdbalisboa/FLIP_MILL/wiki/How%E2%80%90to). 
+
 If you are already well-versed with the tools, platforms and data models presented in this wiki and/or wish to practice before or after the event at MILL, feel free to explore this repository further. You can expand on the existing code and experiment with the different Europeana parameters by requesting [an individual Europeana API](https://pro.europeana.eu/page/get-api) directly at their platform. 
 
 Reach out to the organisers if you wish to be added to this repository as a collaborator. 
 
-## 4. Experiment with Europeana's search website and other tools 
+## 4. (Recommended) Experiment with Europeana's search website and other tools 
 
 A key element of our hands-on activity will be the Europeana platform and data. You are advised to experiment with their search directly through their website, to get familiarised with the data and the platform's capabilities. During our activities, we will not be using the website but diving into their data through API access, which allows us to expand on the search possibilities. You do not have to practice through the API method, but a quick test of their website search option is advised to be able to compare and fully grasp the potential of our activity's method. 
 
@@ -24,7 +26,7 @@ Access the search website [here](https://www.europeana.eu/en)
 
 You can also experiment with EDM, Jupiter and GitHub further if you wish to dive deeper (not mandatory) through online tutorials or by reading each tool's documentation sections. More details [on our how-to section of the wiki](https://github.com/pdbalisboa/FLIP_MILL/wiki/How%E2%80%90to). 
 
-## 5. Register at Europeana and request your own personal API key
+## 5. (Required) Register at Europeana and request your own personal API key
 
 To be able to run the prepared materials/code for our activity, you will need an API key. Europeana provides individual API keys for free for registered users. 
 
