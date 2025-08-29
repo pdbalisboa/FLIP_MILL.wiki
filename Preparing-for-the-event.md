@@ -24,7 +24,32 @@ Access the search website [here](https://www.europeana.eu/en)
 
 You can also experiment with EDM, Jupiter and GitHub further if you wish to dive deeper (not mandatory) through online tutorials or by reading each tool's documentation sections. More details [on our how-to section of the wiki](https://github.com/pdbalisboa/FLIP_MILL/wiki/How%E2%80%90to). 
 
-## 5. Attend the event on the 6th of September 2025 
+## 5. Register at Europeana and request your own personal API key
+
+To be able to run the prepared materials/code for our activity, you will need an API key. Europeana provides individual API keys for free for registered users. 
+
+We kindly ask you to request your API key in advance and not leave this step for the day of the event. You will be asked by Europeana to confirm your registration email and this might take some time, depending on their system. 
+
+Follow these steps to request your key before the event date (no advance knowledge is needed):
+
+1. Go to the Europeana account registration page: https://auth.europeana.eu/auth/realms/europeana/login-actions/registration?client_id=RbWPAapQ6&tab_id=47VGZifYakk
+
+2. Fill out the form (Join option) with your individual information (an active email is crucial for this step, as you will be asked to validate it)
+
+3. You will now be asked to validate your email. Go to your email page/app and, and once you receive the confirmation email from Europeana, follow their steps and confirm your account. 
+
+3. Log in to your newly created Europeana account at https://www.europeana.eu/en/account
+
+4. Once logged in, at the top right conner, select My Profile from the menu. 
+
+5. At your profile page, click on the downarrow next to your profile username and select Manage APIs on the menu. 
+
+6. At the Manage API page, request a Personal API key and await for your key to be confirmed by the platform. 
+
+For more details on how to request the Personal API key, see [here](https://pro.europeana.eu/page/get-api)
+
+
+## 6. Attend the event on the 6th of September 2025 
 
 * Bring your own laptop or similar device 
 > If you find yourself unable to bring a device of your own, no problem! Let us know beforehand so we can adjust the activity accordingly. You will be working in groups, so you will be able to participate in the hands-on process together with your peers. 
