@@ -28,7 +28,7 @@ You can also experiment with EDM, Jupiter and GitHub further if you wish to dive
 
 To be able to run the prepared materials/code for our activity, you will need an API key. Europeana provides individual API keys for free for registered users. 
 
-We kindly ask you to request your API key in advance and not leave this step for the day of the event. You will be asked by Europeana to confirm your registration email and this might take some time, depending on their system. 
+**We kindly ask you to request your API key in advance and not leave this step for the day of the event.** You will be asked by Europeana to confirm your registration email and this might take some time, depending on their system. 
 
 Follow these steps to request your key before the event date (no advance knowledge is needed):
 
