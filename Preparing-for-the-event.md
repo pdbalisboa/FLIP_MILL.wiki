@@ -56,7 +56,7 @@ For more details on how to request the Personal API key, see [here](https://pro.
 * Bring your own laptop or similar device 
 > If you find yourself unable to bring a device of your own, no problem! Let us know beforehand so we can adjust the activity accordingly. You will be working in groups, so you will be able to participate in the hands-on process together with your peers. 
 
-* Arrive 10 minutes early to the venue for drinks & snacks for a quick meet & great with your fellow participants & organisors 
+* Arrive 10 minutes early to the venue for drinks & snacks for a quick meet & greet with your fellow participants & organisors 
 
 > You will be working in groups that have been specially curated based on shared research interests. Arriving earlier will allow you to get to know your group members better and share what you are most excited about! 
 
