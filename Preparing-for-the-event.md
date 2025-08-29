@@ -20,6 +20,8 @@ Reach out to the organisers if you wish to be added to this repository as a coll
 
 A key element of our hands-on activity will be the Europeana platform and data. You are advised to experiment with their search directly through their website, to get familiarised with the data and the platform's capabilities. During our activities, we will not be using the website but diving into their data through API access, which allows us to expand on the search possibilities. You do not have to practice through the API method, but a quick test of their website search option is advised to be able to compare and fully grasp the potential of our activity's method. 
 
+Access the search website [here](https://www.europeana.eu/en)
+
 You can also experiment with EDM, Jupiter and GitHub further if you wish to dive deeper (not mandatory) through online tutorials or by reading each tool's documentation sections. More details [on our how-to section of the wiki](https://github.com/pdbalisboa/FLIP_MILL/wiki/How%E2%80%90to). 
 
 ## 5. Attend the event on the 6th of September 2025 
@@ -36,18 +38,17 @@ You can also experiment with EDM, Jupiter and GitHub further if you wish to dive
 
 For more information about the venue and how to get there, read [here](https://github.com/pdbalisboa/FLIP_MILL/wiki/About#schedule-and-logistics)
 
-## At the event
+## What to expect
  
-### What to expect
 We will first gather for a quick meet & greet with the participants and start with an introduction of the event, expected outcomes and process. You will have the chance to briefly introduce yourself. 
 
 You will be working in thematic groups throughout the day, which have been previously assigned by the organisers. 
 
 We will have a short break at lunchtime, but there will always be a team member at the venue at all times.
 
-You will be guided through the hands-on activity throughout the whole process and can count on the hosts to assist you through it. 
+You will be guided through the hands-on activity throughout the whole process, and you can count on the hosts to assist you through it. 
 
-We will have at the end a dedicated time to present and discuss the group outcomes.
+We will have at the end time to present and discuss the group outcomes.
 
 At the end, you should have:
 
