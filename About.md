@@ -29,19 +29,19 @@ Participants were selected to compose diverse working groups that will target sp
 
 Participation is free, on-site, and no collection management, programming or data engineering experience is required. Participants need only to bring their own laptop and a thirst for **making museum collections more transparent and inclusive.**
 
-### > The challenge
+### The challenge
 > Collection-based institutions have been implementing institutional strategies towards openness and transparency, biased awareness and criticality, and inclusivity and accessibility, particularly those with sensitive collections (e.g. colonial and/or looted assets and ethically restricted assets of violent acts and/or human remains) by calling for external collaborations with specialised researchers and creative practitioners (e.g. through open calls for research and/or creative explorations).
 
 > The problem lies in the current restricted availability and accessibility of the collections in question, which requires that the external proponent have prior knowledge of research gaps, and as such, they already have a privileged position within the knowledge system, perpetuating biases. Collaboration is, moreover, one-sided and set within existing systemic biases, as final decisions on what is relevant to tackle are made by institutions and within their limitations (physical/spatial challenges, but also political and economic restrictions).
 
 > An independent approach that can flag gaps and inconsistencies in available online data would help the field be able to revise its approaches and enable more accessible and richer collaborations between institutions, creative practitioners, and researchers.
 
-### > The participants
+### The participants
 > The 24 selected participants will be a balanced group from different disciplines, skills, and perspectives. The selection process will prioritise those who are interested in knowledge-sharing, cross-disciplinary collaborations, and who have a keen interest in making data more FAIR (Findable, Accessible, Interoperable and Reusable).
 
 > You do not need to be an expert or have prior experience in collection management, programming or data engineering — we value different forms of knowledge and experience. The most important thing is your willingness to collaborate and engage deeply with the process.
 
-### > The outcome
+### The outcome
 > This is, overall, an opportunity to: Network and gain knowledge with fellow peers and across different sectors; share know-how and contribute to initiatives with real societal impact, working towards making museum collections more transparent and inclusive; and strengthen collective efforts and existing networks of independent and EU cultural agents working towards data FAIRness.
 
 ***
