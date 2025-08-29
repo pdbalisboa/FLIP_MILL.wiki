@@ -65,7 +65,7 @@ Participation is free, on-site, and no collection management, programming or dat
 
 > Each team, guided by the session hosts, will then collaborate on outlining potential flagging methods by correlating different data search parameters previously explored. The aim is to come up with possible solutions for identified challenges, enriched by each participant's experience and field interests.
 
-### > Venue
+### Venue
 
 **Location**: 
 **MILL - Makers in Little Lisbon**
@@ -76,7 +76,7 @@ https://mill.pt/
 
 https://maps.app.goo.gl/2HYZ3nXCTSjPSTrXA
 
-### > Public transport:
+### Public transport:
 
 Buses / stops
 
@@ -98,7 +98,7 @@ Metro / stops
 Linha Verde/Green line (Indendente) 
 
 
-**Accessibility**: 
+### Accessibility
 
 MILL is situated at the Calçada do Moinho de Vento, 14B, almost at the top of the hill and its entrance has cobblestones and a couple of small steps. Assistance from the PdBA and the MILL team would be provided to facilitate the entrance of those with reduced mobility. Inside, MILL provides a spacious working environment. We kindly ask you to specify any needs when accepted into the programme. We will do our best to provide a welcoming and accessible environment!
 
