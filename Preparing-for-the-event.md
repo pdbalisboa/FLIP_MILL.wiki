@@ -6,7 +6,7 @@ Selected participants are asked to confirm their participation by the 28th of Au
 
 Selected participants are invited to share their bio and picture to be featured on the wiki and the PdBA social media channels as participants of the collaborative session at MILL. Check your confirmation email for details and formats accepted. 
 
-## 3. (Recommended) Read through the repository's wiki
+## 3. (Recommended) Read through the repository's wiki  
 
 For participants to get the most out of this experience, we advise reading through the repository wiki. This should not take much of your time and will give you a broad overview of key concepts and tools that will be used in the activities. 
 
