@@ -93,7 +93,7 @@ Buses / stops
 730 (Campo Mártires da Pátria)
 
 
-Metro / stops
+Metro/stops
 
 Linha Verde/Green line (Indendente) 
 
@@ -121,10 +121,22 @@ https://www.cienciavitae.pt//en/B915-52CE-1F11
 
 Carolina began her studies in Painting, working mostly with installation and artistic cooperation between artist and public. Later, she specialised in Art Market and Collectionism, which led to her current experience with galleries, art fairs, curatorship and commercial dynamics. Her personal work is directly related to the art market and the professionalisation of artists, continuously searching for problems related to private and public art collections and the limitations of the artwork inside the spaces that host it.
 
+**Fil Pedroso**
+
+Fil Pedroso is a software engineer with experience in low-level UNIX systems, algorithms and back-end programming. Fil Pedroso started their career in the arts as a musician and filmmaker. They hold a Bachelor's degree in music from the Federal University of Minas Gerais and another in Film and Audiovisual by the Fluminense Federal University, and have worked as a director of photography for 10 years.
+
 **Jessica Nicole Connor**
 
 Jessica is an independent researcher, writer, curator, and museum consultant from the US, now living in Évora. She is interested in exploring how museums and historic sites use their resources, collections, and programming to support constituents' understanding of themselves and the world around them. As a museum consultant, Jessica provides custom staff training and audience engagement research and solutions to help better connect audiences with collections.
 https://www.jessicaconnor.me/
+
+**Keitty de Oliveira Silva**
+
+Keitty de Oliveira Silva is a Research Fellow at the University of Évora, engaged in the CULTIVAR and TRANSITION projects, which focus on sustainable development and cultural heritage preservation. She holds a Master’s in Management and Enhancement of Historical and Cultural Heritage (University of Évora/Portugal, 2025), complemented by an Erasmus+ term at the Universidad Complutense de Madrid. Her academic path also includes a Postgraduate degree in Museography and Cultural Heritage (Claretiano University Centre/Brazil, 2019) and a Bachelor’s in History – Memory and Image (Federal University of Paraná/Brazil, 2014). She has participated in several FCT- and EU-funded research projects, academic mobility programs, and international internships, including at the Museo Nacional de Ciencias Naturales (Spain). With experience in organising academic events and coordinating heritage laboratories, her research explores Cultural Heritage and Museology, focusing on the Digital Transformation of Museums and Digital Heritage, with further interests in Industrial and Underwater Heritage.
+
+**Maria Luisa Moita**
+
+Maria Luisa Moita is a PhD candidate in Sociomuseology at Universidade Lusófona, with the support of the UNESCO Chair "Education, Citizenship and Cultural Diversity." Affiliated with the Interdisciplinary Research Centre for Education and Development (CeiED), she holds a Master's degree in Museology from the same institution. She holds a Bachelor's degree in History from the Universidade de São Paulo, and her work examines museum narratives in order to promote historical and social justice. She has worked as a research assistant at the ANO Institute of Arts and Knowledge and has professional experience in Brazilian museums, such as the Pinacoteca de São Paulo and SESC, particularly in collections documentation and database management.
 
 **Vitória Capote**
 
@@ -139,7 +151,7 @@ Vitória Capote is a museologist and PhD candidate in Architecture at Instituto 
 
 Expanding Collections is a Creative FLIP Cross-Sectoral Pioneers-funded project. 
 
-**Creative FLIP's Cross Sectoral Pioneers Programme** supports innovative projects through cross-disciplinary collaboration. [10 innovative pairs](https://creativeflip.creativehubs.net/post/cross-sectoral-pioneers-program) were selected from the Cultural and Creative Sectors (CCSI) and beyond to team up, create, and explore new possibilities together. The  program aims to foster cross-sectoral collaboration, create tangible outputs, enhance peer learning and exchange, and promote innovation through creativity and AI. 
+**Creative FLIP's Cross Sectoral Pioneers Programme** supports innovative projects through cross-disciplinary collaboration. [10 innovative pairs](https://creativeflip.creativehubs.net/post/cross-sectoral-pioneers-program) were selected from the Cultural and Creative Sectors (CCSI) and beyond to team up, create, and explore new possibilities together. The program aims to foster cross-sectoral collaboration, create tangible outputs, enhance peer learning and exchange, and promote innovation through creativity and AI. 
 
 **Expanding Collections** , a collaborative initiative by [PdBA Lisboa](https://palaciodasbelasartes.pt/) (Portugal) and the [Internet Teapot Studio](https://internetteapot.com/) (Netherlands), is an independent project and **one of Creative FLIP's 10 pioneering projects**, that seeks to develop a public-facing online platform designed to foster collaboration between EU-based collection institutions and international creative practitioners. Its goal is to support inclusivity-driven practices that transcend institutional constraints by offering a data flagging system that helps identify and prioritise critical issues for joint action. For the Creative FLIP programme, the activities will be conducted by PdBA curator Lia Carreira and data engineer Daníel Eldjarn Vilhjalmsson. 
 
